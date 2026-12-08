@@ -24,7 +24,7 @@ ARG KOMPOSE_VERSION=1.39.0
 # github-releases:kubernetes-sigs/kustomize
 ARG KUSTOMIZE_VERSION=5.6.0
 # github-tags:python/cpython
-ARG PYTHON_VERSION=3.15.2
+ARG PYTHON_VERSION=3.15.3
 # github-releases:starship/starship
 ARG STARSHIP_VERSION=1.28.0
 # github-releases:stern/stern
