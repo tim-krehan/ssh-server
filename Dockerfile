@@ -8,7 +8,7 @@ ARG ARGOCD_VERSION=3.6.7
 # github-releases:cli/cli
 ARG GHCLI_VERSION=2.108.0
 # github-releases:hickford/git-credential-oauth
-ARG GCO_VERSION=0.18.1
+ARG GCO_VERSION=0.18.2
 # github-releases:golang/go
 ARG GOLANG_VERSION=1.24.4
 # github-releases:arttor/helmify
